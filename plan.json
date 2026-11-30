@@ -54,14 +54,6 @@
           "indicacion": "Entrada en calor. En la zancada, girá el tronco hacia la pierna de adelante. Movilidad y control."
         },
         {
-          "id": "pallof_press",
-          "nombre": "Prensa Pallof",
-          "medida": "reps",
-          "series": 2,
-          "reps": "10 x lado",
-          "indicacion": "Entrada en calor · core anti-rotación. 10 reps o 10 seg de isometría por lado; no dejes que el tronco gire."
-        },
-        {
           "id": "back_squat",
           "nombre": "Sentadilla libre",
           "medida": "kg",
@@ -78,10 +70,10 @@
         },
         {
           "id": "peso_muerto_rumano",
-          "nombre": "Peso muerto rumano",
+          "nombre": "Peso muerto rumano con mancuernas",
           "medida": "kg",
           "series": 4,
-          "reps": "8-10"
+          "reps": "6-8"
         },
         {
           "id": "bulgaras",
@@ -139,10 +131,10 @@
         },
         {
           "id": "peso_muerto_rumano",
-          "nombre": "Peso muerto rumano",
+          "nombre": "Peso muerto rumano con mancuernas",
           "medida": "kg",
           "series": 4,
-          "reps": "8-10"
+          "reps": "6-8"
         },
         {
           "id": "bulgaras",
@@ -322,14 +314,6 @@
           "indicacion": "Entrada en calor. En la zancada, girá el tronco hacia la pierna de adelante. Movilidad y control."
         },
         {
-          "id": "pallof_press",
-          "nombre": "Prensa Pallof",
-          "medida": "reps",
-          "series": 2,
-          "reps": "10 x lado",
-          "indicacion": "Entrada en calor · core anti-rotación. 10 reps o 10 seg de isometría por lado; no dejes que el tronco gire."
-        },
-        {
           "id": "press_pecho_maquina",
           "nombre": "Press de banca en máquina",
           "medida": "kg",
@@ -494,14 +478,6 @@
           "series": 2,
           "reps": "8-10 x pierna",
           "indicacion": "Entrada en calor. En la zancada, girá el tronco hacia la pierna de adelante. Movilidad y control."
-        },
-        {
-          "id": "pallof_press",
-          "nombre": "Prensa Pallof",
-          "medida": "reps",
-          "series": 2,
-          "reps": "10 x lado",
-          "indicacion": "Entrada en calor · core anti-rotación. 10 reps o 10 seg de isometría por lado; no dejes que el tronco gire."
         },
         {
           "id": "jalon_prono",
@@ -781,13 +757,8 @@
       "medida": "reps"
     },
     {
-      "id": "pallof_press",
-      "nombre": "Prensa Pallof",
-      "medida": "reps"
-    },
-    {
       "id": "peso_muerto_rumano",
-      "nombre": "Peso muerto rumano",
+      "nombre": "Peso muerto rumano con mancuernas",
       "medida": "kg"
     },
     {

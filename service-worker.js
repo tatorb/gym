@@ -10,7 +10,7 @@
 // ============================================================
 
 // Si cambiás archivos y no ves los cambios, subí este número (v3, v4...).
-const CACHE = "gym-cache-v33";
+const CACHE = "gym-cache-v34";
 
 const ASSETS = [
   "./",
