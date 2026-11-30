@@ -77,13 +77,6 @@
           "video": "https://youtube.com/shorts/xB1lGVzRwWk"
         },
         {
-          "id": "extension_cuadriceps",
-          "nombre": "Sillón de cuádriceps (extensiones)",
-          "medida": "kg",
-          "series": 3,
-          "reps": "12-15"
-        },
-        {
           "id": "hip_thrust_barra",
           "nombre": "Hip thrust con barra",
           "medida": "kg",
@@ -115,13 +108,6 @@
           "series": 3,
           "reps": "10-12",
           "video": "https://youtube.com/shorts/xB1lGVzRwWk"
-        },
-        {
-          "id": "extension_cuadriceps",
-          "nombre": "Sillón de cuádriceps (extensiones)",
-          "medida": "kg",
-          "series": 3,
-          "reps": "12-15"
         },
         {
           "id": "patada_gluteo_maquina",
@@ -675,11 +661,6 @@
       "nombre": "Hip thrust en máquina",
       "medida": "kg",
       "video": "https://youtube.com/shorts/m8g9VogoxMo"
-    },
-    {
-      "id": "extension_cuadriceps",
-      "nombre": "Extensión de cuádriceps",
-      "medida": "kg"
     },
     {
       "id": "hiperextensiones_45",
