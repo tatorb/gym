@@ -82,6 +82,14 @@
           "medida": "kg",
           "series": 3,
           "reps": "12-15"
+        },
+        {
+          "id": "hip_thrust_barra",
+          "nombre": "Hip thrust con barra",
+          "medida": "kg",
+          "series": 4,
+          "reps": "8-10",
+          "video": "https://youtube.com/shorts/42lU8xsumBo"
         }
       ],
       "ejerciciosGabi": [
@@ -111,6 +119,13 @@
         {
           "id": "extension_cuadriceps",
           "nombre": "Sillón de cuádriceps (extensiones)",
+          "medida": "kg",
+          "series": 3,
+          "reps": "12-15"
+        },
+        {
+          "id": "patada_gluteo_maquina",
+          "nombre": "Patada de glúteo en máquina",
           "medida": "kg",
           "series": 3,
           "reps": "12-15"
