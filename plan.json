@@ -54,13 +54,6 @@
           "indicacion": "Entrada en calor. En la zancada, girá el tronco hacia la pierna de adelante. Movilidad y control."
         },
         {
-          "id": "back_squat",
-          "nombre": "Sentadilla libre",
-          "medida": "kg",
-          "series": 4,
-          "reps": "6-8"
-        },
-        {
           "id": "prensa",
           "nombre": "Prensa 45°",
           "medida": "kg",
@@ -76,21 +69,6 @@
           "reps": "6-8"
         },
         {
-          "id": "bulgaras",
-          "nombre": "Sentadilla búlgara",
-          "medida": "kg",
-          "series": 3,
-          "reps": "10 x pierna",
-          "video": "https://youtu.be/QE4Bc1t9Evs"
-        },
-        {
-          "id": "zancadas",
-          "nombre": "Zancadas",
-          "medida": "kg",
-          "series": 3,
-          "reps": "10 x pierna"
-        },
-        {
           "id": "curl_femoral",
           "nombre": "Camilla femoral (curl de isquios)",
           "medida": "kg",
@@ -103,25 +81,11 @@
           "nombre": "Sillón de cuádriceps (extensiones)",
           "medida": "kg",
           "series": 3,
-          "reps": "12-15"
-        },
-        {
-          "id": "gemelos_pie",
-          "nombre": "Gemelos de pie",
-          "medida": "kg",
-          "series": 4,
           "reps": "12-15"
         }
       ],
       "ejerciciosGabi": [
         {
-          "id": "back_squat",
-          "nombre": "Sentadilla libre",
-          "medida": "kg",
-          "series": 4,
-          "reps": "6-8"
-        },
-        {
           "id": "prensa",
           "nombre": "Prensa 45°",
           "medida": "kg",
@@ -137,21 +101,6 @@
           "reps": "6-8"
         },
         {
-          "id": "bulgaras",
-          "nombre": "Sentadilla búlgara",
-          "medida": "kg",
-          "series": 3,
-          "reps": "10 x pierna",
-          "video": "https://youtu.be/QE4Bc1t9Evs"
-        },
-        {
-          "id": "zancadas",
-          "nombre": "Zancadas",
-          "medida": "kg",
-          "series": 3,
-          "reps": "10 x pierna"
-        },
-        {
           "id": "curl_femoral",
           "nombre": "Camilla femoral (curl de isquios)",
           "medida": "kg",
@@ -164,13 +113,6 @@
           "nombre": "Sillón de cuádriceps (extensiones)",
           "medida": "kg",
           "series": 3,
-          "reps": "12-15"
-        },
-        {
-          "id": "gemelos_pie",
-          "nombre": "Gemelos de pie",
-          "medida": "kg",
-          "series": 4,
           "reps": "12-15"
         }
       ]
@@ -582,11 +524,6 @@
       "video": "https://youtube.com/shorts/xB1lGVzRwWk"
     },
     {
-      "id": "back_squat",
-      "nombre": "Back squat",
-      "medida": "kg"
-    },
-    {
       "id": "back_squat_profundas",
       "nombre": "Back squat profundas",
       "medida": "kg"
@@ -762,11 +699,6 @@
       "medida": "kg"
     },
     {
-      "id": "gemelos_pie",
-      "nombre": "Gemelos de pie",
-      "medida": "kg"
-    },
-    {
       "id": "aperturas_pec_deck",
       "nombre": "Aperturas en máquina (Pec Deck) o cruce de poleas",
       "medida": "kg"
@@ -796,11 +728,6 @@
     {
       "id": "curl_biceps_barra",
       "nombre": "Curl de bíceps con barra",
-      "medida": "kg"
-    },
-    {
-      "id": "zancadas",
-      "nombre": "Zancadas",
       "medida": "kg"
     },
     {
