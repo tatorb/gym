@@ -110,6 +110,23 @@
           "video": "https://youtube.com/shorts/xB1lGVzRwWk"
         },
         {
+          "id": "superserie_abduccion_aduccion",
+          "nombre": "Abducción + Aducción en máquina",
+          "medida": "kg",
+          "superset": [
+            {
+              "nombre": "Abducción en máquina",
+              "series": 3,
+              "reps": "15-20"
+            },
+            {
+              "nombre": "Aducción en máquina",
+              "series": 3,
+              "reps": "15-20"
+            }
+          ]
+        },
+        {
           "id": "patada_gluteo_maquina",
           "nombre": "Patada de glúteo en máquina",
           "medida": "kg",
