@@ -291,14 +291,6 @@
           "medida": "kg",
           "series": 3,
           "reps": "10-12"
-        },
-        {
-          "id": "press_frances",
-          "nombre": "Press francés (rompecráneos)",
-          "medida": "kg",
-          "series": 3,
-          "reps": "10-12",
-          "video": "https://www.youtube.com/watch?v=8f3g6mSk9Nw"
         }
       ],
       "ejerciciosGabi": [
@@ -345,14 +337,6 @@
           "medida": "kg",
           "series": 3,
           "reps": "10-12"
-        },
-        {
-          "id": "press_frances",
-          "nombre": "Press francés (rompecráneos)",
-          "medida": "kg",
-          "series": 3,
-          "reps": "10-12",
-          "video": "https://www.youtube.com/watch?v=8f3g6mSk9Nw"
         }
       ]
     },
@@ -649,12 +633,6 @@
       "id": "aperturas_pec_deck",
       "nombre": "Aperturas en máquina (Pec Deck) o cruce de poleas",
       "medida": "kg"
-    },
-    {
-      "id": "press_frances",
-      "nombre": "Press francés (rompecráneos)",
-      "medida": "kg",
-      "video": "https://www.youtube.com/watch?v=8f3g6mSk9Nw"
     },
     {
       "id": "remo_polea_baja_estrecho",
