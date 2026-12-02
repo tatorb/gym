@@ -249,15 +249,6 @@
       "tipo": "entreno",
       "ejercicios": [
         {
-          "id": "plancha_copenhague",
-          "nombre": "Plancha de Copenhague",
-          "medida": "seg",
-          "series": 2,
-          "reps": "15-20 x lado",
-          "video": "https://www.youtube.com/watch?v=wsrIFTxcBXM",
-          "indicacion": "Entrada en calor. De costado, con el pie/rodilla de arriba apoyado en un banco; sostené la cadera arriba y firme. Hacé los dos lados."
-        },
-        {
           "id": "press_pecho_maquina",
           "nombre": "Press de banca en máquina",
           "medida": "kg",
@@ -398,15 +389,6 @@
       "subtitulo": "Torso tracción",
       "tipo": "entreno",
       "ejercicios": [
-        {
-          "id": "plancha_copenhague",
-          "nombre": "Plancha de Copenhague",
-          "medida": "seg",
-          "series": 2,
-          "reps": "15-20 x lado",
-          "video": "https://www.youtube.com/watch?v=wsrIFTxcBXM",
-          "indicacion": "Entrada en calor. De costado, con el pie/rodilla de arriba apoyado en un banco; sostené la cadera arriba y firme. Hacé los dos lados."
-        },
         {
           "id": "jalon_prono",
           "nombre": "Jalón al pecho",
