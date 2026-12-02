@@ -286,8 +286,8 @@
           "video": "https://youtube.com/shorts/Kl3LEzQ5Zqs"
         },
         {
-          "id": "triceps_acostado_mancuerna",
-          "nombre": "Tríceps acostado con mancuerna",
+          "id": "triceps_parado_mancuerna",
+          "nombre": "Tríceps parado con mancuerna",
           "medida": "kg",
           "series": 3,
           "reps": "10-12"
@@ -340,8 +340,8 @@
           "video": "https://youtube.com/shorts/Kl3LEzQ5Zqs"
         },
         {
-          "id": "triceps_acostado_mancuerna",
-          "nombre": "Tríceps acostado con mancuerna",
+          "id": "triceps_parado_mancuerna",
+          "nombre": "Tríceps parado con mancuerna",
           "medida": "kg",
           "series": 3,
           "reps": "10-12"
@@ -672,8 +672,8 @@
       "medida": "kg"
     },
     {
-      "id": "triceps_acostado_mancuerna",
-      "nombre": "Tríceps acostado con mancuerna",
+      "id": "triceps_parado_mancuerna",
+      "nombre": "Tríceps parado con mancuerna",
       "medida": "kg"
     }
   ]
