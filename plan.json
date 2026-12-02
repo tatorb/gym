@@ -286,12 +286,11 @@
           "video": "https://youtube.com/shorts/Kl3LEzQ5Zqs"
         },
         {
-          "id": "extension_triceps_polea",
-          "nombre": "Extensión de tríceps en polea alta",
+          "id": "triceps_acostado_mancuerna",
+          "nombre": "Tríceps acostado con mancuerna",
           "medida": "kg",
           "series": 3,
-          "reps": "10-12",
-          "video": "https://www.youtube.com/watch?v=GJEmlpJyF9E"
+          "reps": "10-12"
         },
         {
           "id": "press_frances",
@@ -341,12 +340,11 @@
           "video": "https://youtube.com/shorts/Kl3LEzQ5Zqs"
         },
         {
-          "id": "extension_triceps_polea",
-          "nombre": "Extensión de tríceps en polea alta",
+          "id": "triceps_acostado_mancuerna",
+          "nombre": "Tríceps acostado con mancuerna",
           "medida": "kg",
           "series": 3,
-          "reps": "10-12",
-          "video": "https://www.youtube.com/watch?v=GJEmlpJyF9E"
+          "reps": "10-12"
         },
         {
           "id": "press_frances",
@@ -653,12 +651,6 @@
       "medida": "kg"
     },
     {
-      "id": "extension_triceps_polea",
-      "nombre": "Extensión de tríceps en polea alta",
-      "medida": "kg",
-      "video": "https://www.youtube.com/watch?v=GJEmlpJyF9E"
-    },
-    {
       "id": "press_frances",
       "nombre": "Press francés (rompecráneos)",
       "medida": "kg",
@@ -677,6 +669,11 @@
     {
       "id": "curl_biceps_barra",
       "nombre": "Curl de bíceps con barra",
+      "medida": "kg"
+    },
+    {
+      "id": "triceps_acostado_mancuerna",
+      "nombre": "Tríceps acostado con mancuerna",
       "medida": "kg"
     }
   ]
