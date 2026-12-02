@@ -258,22 +258,6 @@
           "indicacion": "Entrada en calor. De costado, con el pie/rodilla de arriba apoyado en un banco; sostené la cadera arriba y firme. Hacé los dos lados."
         },
         {
-          "id": "puente_gluteo_una_pierna",
-          "nombre": "Puente de glúteo a una pierna",
-          "medida": "reps",
-          "series": 2,
-          "reps": "10-12 x lado",
-          "indicacion": "Entrada en calor. Apretá el glúteo arriba, sin arquear la zona lumbar."
-        },
-        {
-          "id": "zancada_rotacion",
-          "nombre": "Zancadas con rotación de tronco",
-          "medida": "reps",
-          "series": 2,
-          "reps": "8-10 x pierna",
-          "indicacion": "Entrada en calor. En la zancada, girá el tronco hacia la pierna de adelante. Movilidad y control."
-        },
-        {
           "id": "press_pecho_maquina",
           "nombre": "Press de banca en máquina",
           "medida": "kg",
@@ -422,22 +406,6 @@
           "reps": "15-20 x lado",
           "video": "https://www.youtube.com/watch?v=wsrIFTxcBXM",
           "indicacion": "Entrada en calor. De costado, con el pie/rodilla de arriba apoyado en un banco; sostené la cadera arriba y firme. Hacé los dos lados."
-        },
-        {
-          "id": "puente_gluteo_una_pierna",
-          "nombre": "Puente de glúteo a una pierna",
-          "medida": "reps",
-          "series": 2,
-          "reps": "10-12 x lado",
-          "indicacion": "Entrada en calor. Apretá el glúteo arriba, sin arquear la zona lumbar."
-        },
-        {
-          "id": "zancada_rotacion",
-          "nombre": "Zancadas con rotación de tronco",
-          "medida": "reps",
-          "series": 2,
-          "reps": "8-10 x pierna",
-          "indicacion": "Entrada en calor. En la zancada, girá el tronco hacia la pierna de adelante. Movilidad y control."
         },
         {
           "id": "jalon_prono",
