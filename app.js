@@ -398,15 +398,34 @@ function renderStatusBar() {
     bar.classList.remove("hidden");
   } else if (syncError) {
     bar.className = "status-bar error";
-    bar.textContent = `⚠️ No se pudo subir a Supabase (${p} pendiente${p > 1 ? "s" : ""}). Tocá para ver el motivo.`;
-    bar.onclick = () => alert(
-      "Error al sincronizar con Supabase:\n\n" + syncError +
-      "\n\nSi el mensaje menciona una columna que no existe " +
-      "(por ejemplo \"kg2\" o \"reps\"), abrí Supabase → SQL Editor y corré:\n\n" +
+    bar.textContent = p > 0
+      ? `⚠️ No se pudo subir a Supabase (${p} pendiente${p > 1 ? "s" : ""}). Tocá para ver el motivo.`
+      : "⚠️ No pude conectar con Supabase (nada quedó pendiente). Tocá para ver el motivo.";
+    const SQL_COLS =
       "alter table public.registros add column if not exists medida text not null default 'kg';\n" +
       "alter table public.registros add column if not exists kg2 numeric;\n" +
-      "alter table public.registros add column if not exists reps numeric;"
-    );
+      "alter table public.registros add column if not exists reps numeric;";
+    bar.onclick = () => {
+      const e = String(syncError || "");
+      const esColumna = /column|columna|kg2|reps|medida|does not exist|no existe|schema cache/i.test(e);
+      const esRed = /load failed|failed to fetch|networkerror|network request failed|typeerror|net::/i.test(e);
+      let msg = "Error al sincronizar con Supabase:\n\n" + e + "\n\n";
+      if (esColumna) {
+        msg += "Falta una columna en la tabla. Abrí Supabase → SQL Editor y corré:\n\n" + SQL_COLS;
+      } else if (esRed) {
+        msg +=
+          "Es un problema de CONEXIÓN (no falta ninguna columna). Tus cargas están guardadas en el teléfono: no se perdió nada.\n\n" +
+          "Probá, en este orden:\n" +
+          "1) Revisá que tengas internet (abrí cualquier web).\n" +
+          "2) Lo más común: el proyecto de Supabase se \"durmió\". En el plan gratis se pausa tras ~1 semana sin uso. Entrá a supabase.com → tu proyecto → si dice \"Paused\", tocá Restore/Resume, esperá 1-2 min y volvé a abrir la app.\n" +
+          "3) Si usás un bloqueador de contenido o pestaña privada, probá sin eso.";
+      } else {
+        msg +=
+          "Si menciona una columna que no existe (ej. \"kg2\" o \"reps\"), abrí Supabase → SQL Editor y corré:\n\n" + SQL_COLS +
+          "\n\nSi dice \"Load failed\" o similar, es un problema de conexión o el proyecto de Supabase está pausado (restaurálo en supabase.com).";
+      }
+      alert(msg);
+    };
     bar.classList.remove("hidden");
   } else if (p > 0) {
     bar.className = "status-bar syncing";
