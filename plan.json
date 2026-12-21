@@ -54,6 +54,13 @@
           "indicacion": "Entrada en calor. En la zancada, girá el tronco hacia la pierna de adelante. Movilidad y control."
         },
         {
+          "id": "back_squat",
+          "nombre": "Sentadilla con barra",
+          "medida": "kg",
+          "series": 4,
+          "reps": "6-8"
+        },
+        {
           "id": "prensa",
           "nombre": "Prensa 45°",
           "medida": "kg",
@@ -652,6 +659,11 @@
     {
       "id": "triceps_parado_mancuerna",
       "nombre": "Tríceps parado con mancuerna",
+      "medida": "kg"
+    },
+    {
+      "id": "back_squat",
+      "nombre": "Sentadilla con barra",
       "medida": "kg"
     }
   ]
