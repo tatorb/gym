@@ -94,6 +94,13 @@
       ],
       "ejerciciosGabi": [
         {
+          "id": "back_squat",
+          "nombre": "Sentadilla con barra",
+          "medida": "kg",
+          "series": 4,
+          "reps": "6-8"
+        },
+        {
           "id": "prensa",
           "nombre": "Prensa 45°",
           "medida": "kg",
